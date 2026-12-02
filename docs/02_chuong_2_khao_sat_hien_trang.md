@@ -30,15 +30,14 @@ Tuy nhiên, vào các khung giờ cao điểm, mật độ xe máy lớn cùng h
 
 Hệ thống đèn tín hiệu giao thông tại nút giao Hàng Xanh có vai trò điều phối lưu lượng phương tiện giữa các hướng giao cắt và bảo đảm an toàn giao thông.
 
-Trong phạm vi nghiên cứu, chu kỳ đèn tín hiệu được mô phỏng với tổng thời gian 90 giây. Chu kỳ này được sử dụng làm cơ sở xây dựng mô hình điều khiển giao thông trong SUMO.
+Trong phạm vi nghiên cứu, chu kỳ đèn tín hiệu chuẩn hóa được mô phỏng với tổng thời gian 90 giây (`TL_HANGXANH`). Chu kỳ này được sử dụng làm cơ sở xây dựng mô hình điều khiển giao thông trong SUMO.
 
-Phân bổ thời lượng các pha đèn được thiết lập như sau:
+Phân bổ thời lượng các pha đèn được thiết lập đối xứng theo hai trục chính như sau:
 
-- Pha xanh hướng Điện Biên Phủ: 45 giây.
-- Pha xanh hướng Xô Viết Nghệ Tĩnh: 35 giây.
-- Đèn vàng và thời gian chuyển pha: 10 giây.
+- Pha 1 (Hướng Điện Biên Phủ): Đèn xanh 42 giây, đèn vàng 3 giây.
+- Pha 2 (Hướng Xô Viết Nghệ Tĩnh): Đèn xanh 42 giây, đèn vàng 3 giây.
 
-Việc ưu tiên thời gian xanh cho hướng Điện Biên Phủ phản ánh đặc điểm lưu lượng thực tế khi đây là hướng có mật độ phương tiện lớn nhất tại khu vực nghiên cứu.
+*(Lưu ý: Trên bản đồ thực tế nhập từ OpenStreetMap, hệ thống đèn được tách chi tiết hơn theo từng cụm nút giao con nhưng vẫn giữ chu kỳ tổng thể 90 giây).*
 
 ---
 
@@ -104,9 +103,7 @@ Dựa trên đặc điểm giao thông đô thị tại Thành phố Hồ Chí M
 - Ô tô con: khoảng 15%.
 - Xe buýt: khoảng 5%.
 
-Các tỷ lệ trên được sử dụng để xây dựng tệp tuyến lưu lượng:
-
-`SUMO/route_nhanh2_dbp_out.rou.xml`
+Các tỷ lệ trên được sử dụng để xây dựng tệp tuyến lưu lượng phân nhánh chuẩn hóa (`SUMO/archive_du_phong/route_nhanh2_dbp_out.rou.xml`) kết hợp với mô hình trực quan hóa trên bản đồ thực tế OSM (`SUMO/hangxanh_real.rou.xml`).
 
 Việc duy trì tỷ lệ xe máy ở mức cao giúp mô hình phản ánh sát đặc điểm lưu thông thực tế của khu vực nghiên cứu. Đồng thời, tỷ lệ ô tô con và xe buýt được bổ sung nhằm tái hiện đầy đủ cơ cấu phương tiện thường gặp trên tuyến Điện Biên Phủ hướng ra Cầu Sài Gòn.
 

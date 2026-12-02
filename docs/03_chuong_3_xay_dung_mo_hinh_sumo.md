@@ -26,8 +26,7 @@ Sau khi chuyển đổi dữ liệu OSM, mạng lưới đường được đưa
 
 Các công việc thực hiện:
 
-- Khai báo và kiểm tra các nhánh đường tiếp cận trong tệp `hangxanh.edg.xml`.
-- Khai báo các nút giao thông trong tệp `hangxanh.nod.xml`.
+- Khai báo và kiểm tra các nhánh đường tiếp cận trong tệp `hangxanh.edg.xml` và các nút giao trong `hangxanh.nod.xml` (lưu trữ tại `SUMO/archive_du_phong/` cho mô hình định lượng 4 nhánh), song song với mạng lưới thực tế `hangxanh_real.net.xml` trích xuất từ OSM.
 - Kiểm tra sự kết nối giữa các đoạn đường và bảo đảm phương tiện có thể di chuyển liên tục.
 - Cấu hình tầng cầu vượt thép để tách biệt với các nút giao trên mặt đất.
 - Kiểm tra và điều chỉnh liên kết làn xe (lane connections) cho các hướng rẽ trái, rẽ phải và đi thẳng.
@@ -41,23 +40,23 @@ Sau khi chỉnh sửa, sử dụng NETCONVERT để tạo lại tệp mạng lư
 
 Trong mô hình giao thông, ba loại phương tiện chính được sử dụng gồm xe máy, ô tô con và xe buýt.
 
-Các thông số được khai báo trong tệp `hangxanh.vTypes.xml` như sau:
+Các thông số được khai báo trong tệp `SUMO/hangxanh.vtypes.xml` như sau:
 
-| Loại phương tiện | Chiều dài | Chiều rộng | Gia tốc | Khoảng cách tối thiểu |
+| Loại phương tiện | Chiều dài | Chiều rộng | Gia tốc (`accel`) | Khoảng cách tối thiểu (`minGap`) |
 |---|---:|---:|---:|---:|
-| Xe máy (motorcycle) | 1,9 m | 0,8 m | 2,6 m/s² | 0,5 m |
-| Ô tô con (passenger) | 4,5 m | 1,8 m | Theo cấu hình SUMO | 1,5 m |
-| Xe buýt (bus) | 10,5 m | 2,5 m | Theo cấu hình SUMO | 2,0 m |
+| Xe máy (`motorcycle`) | 1,9 m | 0,8 m | 3,2 m/s² | 0,3 m |
+| Ô tô con (`passenger`) | 4,5 m | 1,8 m | 2,5 m/s² | 0,8 m |
+| Xe buýt (`bus`) | 10,5 m | 2,5 m | 1,8 m/s² | 1,2 m |
 
-Các thông số được sử dụng nhằm mô phỏng sự khác biệt về kích thước và khả năng di chuyển của từng loại phương tiện.
+Các thông số trên được hiệu chỉnh theo đặc thù giao thông đô thị Việt Nam (xe máy bám sát, tăng tốc nhanh khi đèn xanh).
 
-Ngoài ra, mô hình thiết lập chức năng lách làn cho xe máy bằng tham số:
+Ngoài ra, mô hình thiết lập chức năng lách làn cho xe máy và chuyển làn linh hoạt bằng các tham số:
 
-`lateral-resolution="0.8"`
+`lateral-resolution="0.8"`, `lanechange.duration="0"`, `lanechange.overtake-right="true"`
 
-Chức năng này hỗ trợ mô phỏng hành vi di chuyển ngang của xe máy trong điều kiện giao thông hỗn hợp.
+Chức năng này hỗ trợ mô phỏng hành vi di chuyển ngang và vượt phải của xe máy trong điều kiện giao thông hỗn hợp.
 
-Các tuyến đường di chuyển được khai báo trong tệp `routes.xml`. Mỗi tuyến đường xác định điểm xuất phát, các đoạn đường đi qua và điểm kết thúc của phương tiện.
+Các tuyến đường di chuyển được khai báo trong 4 tệp lộ trình phân nhánh (`route_nhanh1_dbp_in.rou.xml` đến `route_nhanh4_xvnt_tn.rou.xml` cho mô hình định lượng) và tệp `hangxanh_real.rou.xml` (cho bản đồ thực tế OSM). Mỗi tuyến đường xác định điểm xuất phát, các đoạn đường đi qua và điểm kết thúc của phương tiện.
 
 ### 3.2.2. Thiết lập chương trình đèn tín hiệu cố định (traffic_lights)
 
@@ -85,7 +84,7 @@ Việc thiết lập chu kỳ đèn cố định giúp mô hình đánh giá ả
 
 ## 3.3. Thiết lập các kịch bản mô phỏng theo mức lưu lượng
 
-Để đánh giá khả năng hoạt động của mạng lưới đường trong những điều kiện giao thông khác nhau, ba kịch bản mô phỏng được xây dựng dựa trên hệ số lưu lượng (scale factor).
+Để đánh giá khả năng hoạt động của mạng lưới đường trong những điều kiện giao thông khác nhau, ba kịch bản mô phỏng được xây dựng dựa trên hệ số lưu lượng (scale factor). Ở mô hình định lượng 4 nhánh (dùng để xuất bảng số liệu theo từng loại xe ở Chương 4), hệ số được thiết lập ở các mức **50% (0.5)**, **100% (1.0)** và **175% (1.75)**. Bên cạnh đó, trên bản đồ trực quan hóa thực tế OSM (`hangxanh_real_kb1..kb3.sumocfg`), hệ số được hiệu chỉnh tương ứng là **15% (0.15)**, **85% (0.85)** và **100% (1.0)** để phù hợp với mật độ nền của OpenStreetMap.
 
 ### 3.3.1. Kịch bản 1: Mức lưu lượng thấp (50% - Giờ thấp điểm)
 

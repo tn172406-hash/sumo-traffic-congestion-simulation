@@ -1,7 +1,7 @@
 # PHẦN MỞ ĐẦU & CHƯƠNG 1: TỔNG QUAN VỀ ÙN TẮC GIAO THÔNG VÀ MÔ PHỎNG SUMO
 
 **Người thực hiện:** Thành viên 1  
-**Phụ trách kỹ thuật SUMO:** `SUMO/route_nhanh1_dbp_in.rou.xml` (Nhánh Điện Biên Phủ vào trung tâm Q1)
+**Phụ trách kỹ thuật SUMO:** `SUMO/archive_du_phong/route_nhanh1_dbp_in.rou.xml` (Nhánh Điện Biên Phủ vào trung tâm Q1) & kiểm tra trực quan trên bản đồ thực tế OSM (`SUMO/hangxanh_real.net.xml`)
 
 ---
 
@@ -180,12 +180,10 @@ Về mặt cơ sở lý thuyết, nhóm đã làm rõ rằng ùn tắc tại nú
 
 Về mặt kết quả mô phỏng, các chỉ số được đo là tốc độ, thời gian chờ theo loại xe và số xe đứng im. Kết quả cho thấy:
 
-- Ở kịch bản thấp điểm (50%), nút giao vận hành **[ĐIỀN: mô tả ngắn + số, ví dụ thời gian chờ trung bình ... giây, tốc độ trung bình ... km/h, theo Chương 4]**.
-- Ở kịch bản trung bình (100%), **[ĐIỀN: số liệu + nhận xét]**.
-- Ở kịch bản cao điểm (175%), **[ĐIỀN: số liệu + nhận xét: có xuất hiện hàng chờ kéo dài không, loại xe nào chờ lâu nhất]**.
-- Ngưỡng lưu lượng tại đó tình trạng ùn tắc bắt đầu xuất hiện rõ rệt là **[ĐIỀN: theo kết luận của Thành viên 4 ở Chương 4]**.
-
-<!-- Ghi chú cho nhóm: các số liệu trên phải lấy từ Bao_Cao_Tong_Hop_3_Kich_Ban.csv và phần phân tích của Chương 4; Thành viên 1 không tự đặt số. Nên thống nhất nội dung này với Thành viên 4 trước khi chốt. -->
+- Ở kịch bản thấp điểm (50%), nút giao vận hành tương đối thông thoáng với vận tốc trung bình toàn mạng đạt **5,32 km/h**, số xe dừng đỗ kẹt cực đại là **1.518 xe**; thời gian chờ trung bình của xe máy, ô tô con và xe buýt lần lượt là **239,7 giây**, **203,6 giây** và **275,2 giây**.
+- Ở kịch bản trung bình (100%), lưu lượng tăng gấp đôi làm vận tốc trung bình toàn mạng giảm xuống còn **4,39 km/h** (giảm 17,48%), số xe kẹt cực đại tăng lên **1.581 xe**; thời gian chờ của xe buýt tăng lên **297,6 giây**, trong khi xe máy và ô tô con đạt lần lượt **136,6 giây** và **108,2 giây** nhờ phần lớn dòng đi thẳng thoát nhanh qua cầu vượt thép.
+- Ở kịch bản cao điểm (175%), nút giao xuất hiện hàng xe chờ kéo dài vượt sức chứa đoạn dẫn trước ngã tư, vận tốc trung bình tụt xuống chỉ còn **3,75 km/h** (mức đi bộ) và số xe kẹt cực đại chạm mốc **1.633 xe**; **xe buýt** là nhóm chịu ảnh hưởng nặng nề nhất với thời gian chờ tăng vọt lên **427,3 giây** (hơn 7 phút, tăng 43,6% so với kịch bản trung bình), tiếp theo là xe máy (**159,6 giây**) và ô tô con (**112,6 giây**).
+- Ngưỡng lưu lượng tới hạn tại đó tình trạng ùn tắc kéo dài bắt đầu kích hoạt rõ rệt nằm ngay sau mức 100% thiết kế, tiến vào vùng **120% – 130%** lưu lượng cơ sở trở lên (khi vận tốc trung bình giảm dưới 4,0 km/h và thời gian chờ xe buýt vượt ngưỡng 300 giây).
 
 Điều đáng nhấn mạnh là những kết luận trên chỉ có giá trị trong phạm vi các giả thiết của mô hình đã nêu ở phần Mở đầu. Chúng cho thấy **xu hướng và mức chênh lệch giữa các kịch bản**, không phải dự báo tuyệt đối.
 

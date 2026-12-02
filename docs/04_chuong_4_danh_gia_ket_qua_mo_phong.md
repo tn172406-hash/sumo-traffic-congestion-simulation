@@ -1,6 +1,6 @@
 # CHƯƠNG 4: PHÂN TÍCH VÀ ĐÁNH GIÁ KẾT QUẢ MÔ PHỎNG
 **Người thực hiện:** Thành viên 4  
-**Phụ trách kỹ thuật SUMO:** `SUMO/route_nhanh4_xvnt_tn.rou.xml` (Nhánh Xô Viết Nghệ Tĩnh từ Thị Nghè)
+**Phụ trách kỹ thuật SUMO:** `SUMO/archive_du_phong/route_nhanh4_xvnt_tn.rou.xml` (Nhánh Xô Viết Nghệ Tĩnh từ Thị Nghè) & phân tích số liệu tổng hợp 3 kịch bản
 
 ---
 
@@ -21,12 +21,12 @@
 - Tại khu vực nút giao: Xung đột rẽ trái dưới ngã tư (đặc biệt là luồng từ XVNT rẽ trái vào Điện Biên Phủ giao cắt với luồng đối diện) kết hợp với hiện tượng khóa nút (gridlock) gây tắc nghẽn kéo dài lan tỏa sang toàn bộ các nhánh tiếp cận.
 
 ### 4.1.4. Hình ảnh trực quan hóa tình trạng giao thông trên giao diện SUMO-GUI
-*(Chèn ảnh chụp màn hình từ SUMO-GUI: `images/hien_trang_un_tac_gui.png`)*
+![Hình ảnh mô phỏng giao thông nút giao Hàng Xanh trên SUMO-GUI](image.png)
 - Phân tích trực quan: Quan sát trên giao diện SUMO-GUI tại Kịch bản 3 cho thấy mật độ phương tiện tập trung dày đặc (hiển thị bằng dải màu đỏ/vàng liên tục) trên đoạn đường gom nhánh XVNT từ Thị Nghè lên. Các xe buýt có kích thước lớn nằm chắn ngang khu vực chuyển tiếp trước nút giao khiến dòng xe máy phía sau bị dồn nén cục bộ và không thể luồn lách thoát nút.
 ---
 
 ## 4.2. So sánh và đánh giá các chỉ số vận hành giao thông
-*(Sử dụng số liệu từ file `SUMO/Bao_Cao_Tong_Hop_3_Kich_Ban.csv` và 2 biểu đồ)*
+*(Sử dụng bộ số liệu chuẩn hóa 4 nhánh với 3 mức 50% – 100% – 175% từ mô hình định lượng trong `SUMO/archive_du_phong/output/`)*
 ### Bảng số liệu tổng hợp:
 | Chỉ số vận hành | Kịch bản 1 (Thấp) | Kịch bản 2 (Vừa) | Kịch bản 3 (Cao) |
 |---|:---:|:---:|:---:|

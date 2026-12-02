@@ -18,25 +18,22 @@ SCENARIOS = [
         'id': 'kb1',
         'name': 'Kịch bản 1 (Thấp điểm - 50%)',
         'scale': 0.5,
-        'tripinfo': r'output_real/real_kb1_tripinfo.xml',
-        'summary': r'output_real/real_kb1_summary.xml',
-        'queue': r'output_real/real_kb1_queue.xml'
+        'tripinfo': r'archive_du_phong/output/kb1_tripinfo.xml',
+        'summary': r'archive_du_phong/output/kb1_summary.xml'
     },
     {
         'id': 'kb2',
         'name': 'Kịch bản 2 (Trung bình - 100%)',
         'scale': 1.0,
-        'tripinfo': r'output_real/real_kb2_tripinfo.xml',
-        'summary': r'output_real/real_kb2_summary.xml',
-        'queue': r'output_real/real_kb2_queue.xml'
+        'tripinfo': r'archive_du_phong/output/kb2_tripinfo.xml',
+        'summary': r'archive_du_phong/output/kb2_summary.xml'
     },
     {
         'id': 'kb3',
         'name': 'Kịch bản 3 (Cao điểm - 175%)',
         'scale': 1.75,
-        'tripinfo': r'output_real/real_kb3_tripinfo.xml',
-        'summary': r'output_real/real_kb3_summary.xml',
-        'queue': r'output_real/real_kb3_queue.xml'
+        'tripinfo': r'archive_du_phong/output/kb3_tripinfo.xml',
+        'summary': r'archive_du_phong/output/kb3_summary.xml'
     }
 ]
 

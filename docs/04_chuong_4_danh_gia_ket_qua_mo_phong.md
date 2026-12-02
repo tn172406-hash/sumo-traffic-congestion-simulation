@@ -30,25 +30,25 @@
 ### Bảng số liệu tổng hợp:
 | Chỉ số vận hành | Kịch bản 1 (Thấp) | Kịch bản 2 (Vừa) | Kịch bản 3 (Cao) |
 |---|:---:|:---:|:---:|
-| Vận tốc trung bình (km/h) | 5.32 | 4.39 | 3.75 |
-| Số xe kẹt lớn nhất (xe) | 1.518 | 1.581 | 1.633 |
-| Thời gian chờ xe máy (giây) | 239.7 | 136.6 | 159.6 |
-| Thời gian chờ ô tô con (giây) | 203.6 | 108.2 | 112.6 |
-| Thời gian chờ xe buýt (giây) | 275.2 | 297.6 | **427.3** |
+| Vận tốc trung bình (km/h) | 6.50 | 4.53 | 3.73 |
+| Số xe kẹt lớn nhất (xe) | 1.315 | 1.722 | 1.796 |
+| Thời gian chờ xe máy (giây) | 172.3 | 110.8 | 147.8 |
+| Thời gian chờ ô tô con (giây) | 150.1 | 102.8 | 120.5 |
+| Thời gian chờ xe buýt (giây) | 133.8 | 263.1 | **303.9** |
 
 ### 4.2.1. Đánh giá sự gia tăng của thời gian chờ trung bình (Waiting Time)
 *(Chèn biểu đồ: `SUMO/bieu_do_1_thoi_gian_cho.png`)*
 Từ bảng số liệu CSV và Biểu đồ 1, thời gian chờ trung bình cho thấy sự phân hóa rõ rệt giữa các nhóm phương tiện:
 
-- Nhóm xe buýt chịu ảnh hưởng nặng nề nhất: Thời gian chờ của xe buýt tăng liên tục qua cả 3 kịch bản (275,2s → 297,6s → 427,3s). Đáng chú ý, khi chuyển từ mức trung bình (KB2) sang cao điểm (KB3), thời gian chờ xe buýt tăng đột biến thêm 129,7 giây (tương đương mức tăng 43,6%, xấp xỉ ngưỡng tăng đột biến ~55% so với trạng thái lưu thông cơ sở ở KB1). Nguyên nhân là do trên nhánh XVNT từ Thị Nghè lên, xe buýt bắt buộc phải đi đường gom bên dưới để vào trạm dừng hoặc rẽ hướng, đồng thời kích thước lớn khiến xe buýt không thể chuyển làn linh hoạt khi dòng xe bão hòa.
+- Nhóm xe buýt chịu ảnh hưởng nặng nề nhất: Thời gian chờ của xe buýt tăng liên tục qua cả 3 kịch bản (133,8s → 263,1s → 303,9s). Đáng chú ý, khi chuyển từ mức thấp điểm (KB1) sang cao điểm (KB3), thời gian chờ xe buýt tăng hơn gấp đôi (+127,1%, vượt ngưỡng 300 giây/xe). Nguyên nhân là do trên nhánh XVNT từ Thị Nghè lên, xe buýt bắt buộc phải đi đường gom bên dưới để vào trạm dừng hoặc rẽ hướng, đồng thời kích thước lớn khiến xe buýt không thể chuyển làn linh hoạt khi dòng xe bão hòa.
 
-- Nhóm xe máy và ô tô con: Ở Kịch bản 2 và Kịch bản 3, thời gian chờ của xe máy lần lượt là 136,6s và 159,6s (tăng 16,84%); ô tô con là 108,2s và 112,6s (tăng 4,07%). Sở dĩ giá trị trung bình toàn mạng của hai nhóm này thấp hơn xe buýt (và thấp hơn mức tích lũy cục bộ ở KB1) là do một tỷ lệ lớn xe máy và ô tô con đi thẳng qua cầu vượt thép Hàng Xanh, giúp rút ngắn thời gian dừng chờ dưới nút giao. Tuy nhiên, phần phương tiện đi đường gom bên dưới nhánh XVNT vẫn chịu trễ lớn khi lưu lượng đạt 175%.
+- Nhóm xe máy và ô tô con: Ở Kịch bản 2 và Kịch bản 3, thời gian chờ của xe máy lần lượt là 110,8s và 147,8s (tăng 33,4%); ô tô con là 102,8s và 120,5s (tăng 17,2%). Sở dĩ giá trị trung bình toàn mạng của hai nhóm này thấp hơn xe buýt là do một tỷ lệ lớn xe máy và ô tô con đi thẳng qua cầu vượt thép Hàng Xanh, giúp rút ngắn thời gian dừng chờ dưới nút giao. Tuy nhiên, phần phương tiện đi đường gom bên dưới nhánh XVNT vẫn chịu trễ lớn khi lưu lượng đạt 175%.
 
 ### 4.2.2. Đánh giá sự suy giảm của tốc độ trung bình (Mean Speed)
 *(Chèn biểu đồ: `SUMO/bieu_do_2_van_toc_va_un_tac.png`)*
-- Xu hướng suy giảm tuyến tính: Tốc độ trung bình toàn mạng lưới giảm liên tục từ 5,32 km/h (KB1) xuống 4,39 km/h (KB2, giảm 17,48%) và chạm đáy ở mức 3,75 km/h (KB3, giảm tổng cộng 29,51% so với KB1).
+- Xu hướng suy giảm rõ rệt: Tốc độ trung bình toàn mạng lưới giảm liên tục từ 6,50 km/h (KB1) xuống 4,53 km/h (KB2, giảm 30,3%) và chạm đáy ở mức 3,73 km/h (KB3, giảm tổng cộng 42,6% so với KB1).
 
-- Nguyên nhân kỹ thuật: Vận tốc dưới 4 km/h ở Kịch bản 3 tương đương với tốc độ đi bộ, phản ánh trạng thái dòng xe di chuyển nhích từng đoạn ngắn (stop-and-go). Mật độ phương tiện dừng đỗ tăng cao khiến số xe kẹt lớn nhất (halting vehicles) đạt đỉnh 1.633 xe, triệt tiêu khả năng tăng tốc của dòng xe ngay cả khi tín hiệu đèn chuyển sang pha xanh.
+- Nguyên nhân kỹ thuật: Vận tốc dưới 4 km/h ở Kịch bản 3 tương đương với tốc độ đi bộ, phản ánh trạng thái dòng xe di chuyển nhích từng đoạn ngắn (stop-and-go). Mật độ phương tiện dừng đỗ tăng cao khiến số xe kẹt lớn nhất (halting vehicles) đạt đỉnh 1.796 xe, triệt tiêu khả năng tăng tốc của dòng xe ngay cả khi tín hiệu đèn chuyển sang pha xanh.
 ### 4.2.3. Đánh giá độ dài hàng xe chờ và thời gian hành trình trên các nhánh tiếp cận
 - Độ dài hàng xe chờ (Queue Length): Trên nhánh XVNT hướng từ Thị Nghè lên, hàng xe chờ tại đường gom tăng tỷ lệ thuận với lưu lượng đầu vào. Ở Kịch bản 3, chiều dài hàng chờ vượt quá chiều dài đoạn đường gom từ chân cầu vượt đến vạch dừng ngã tư, gây tràn hàng chờ ngược lên khu vực phân luồng trước cầu vượt.
 
@@ -59,9 +59,9 @@ Từ bảng số liệu CSV và Biểu đồ 1, thời gian chờ trung bình ch
 ### 4.3.1. Phân tích tương quan giữa mức tăng lưu lượng và mức độ suy giảm dịch vụ
 Đối chiếu dữ liệu từ Bao_Cao_Tong_Hop_3_Kich_Ban.csv và hai biểu đồ phân tích, mối tương quan giữa mức tải lưu lượng và chất lượng khai thác tại nút giao Hàng Xanh chia làm 2 giai đoạn rõ rệt:
 
-- Giai đoạn từ 50% lên 100% lưu lượng (KB1 → KB2): Lưu lượng tăng gấp đôi nhưng tốc độ trung bình chỉ giảm 0,93 km/h (từ 5,32 xuống 4,39 km/h) và số xe kẹt tăng thêm 63 xe (+4,15%). Điều này chứng tỏ tại ngưỡng 100% lưu lượng, hạ tầng hiện hữu (cầu vượt thép kết hợp điều khiển đèn tín hiệu dưới nút) vẫn còn khả năng tự điều tiết và giải tỏa dòng xe.
+- Giai đoạn từ 50% lên 100% lưu lượng (KB1 → KB2): Lưu lượng tăng gấp đôi làm tốc độ trung bình giảm 1,97 km/h (từ 6,50 xuống 4,53 km/h) và số xe kẹt cực đại tăng thêm 407 xe (+30,95%). Tuy nhiên, tại ngưỡng 100% lưu lượng, hạ tầng hiện hữu (cầu vượt thép kết hợp điều khiển đèn tín hiệu dưới nút) vẫn duy trì được khả năng giải tỏa và chưa rơi vào trạng thái khóa nút hoàn toàn.
 
-- Giai đoạn từ 100% lên 175% lưu lượng (KB2 → KB3): Khi lưu lượng vượt ngưỡng 100%, hệ thống bước vào trạng thái mất ổn định phi tuyến. Tốc độ trung bình tụt xuống 3,75 km/h, số xe kẹt chạm mốc 1.633 xe, và đặc biệt thời gian chờ của xe buýt tăng vọt từ 297,6s lên 427,3s.
+- Giai đoạn từ 100% lên 175% lưu lượng (KB2 → KB3): Khi lưu lượng vượt ngưỡng 100%, hệ thống bước vào trạng thái mất ổn định phi tuyến. Tốc độ trung bình tụt xuống 3,73 km/h, số xe kẹt chạm mốc 1.796 xe, và đặc biệt thời gian chờ của xe buýt tăng lên 303,9s (vượt mốc 5 phút).
 
 ### 4.3.2. Xác định điểm tới hạn dẫn đến ùn tắc kéo dài
 Từ kết quả phân tích định lượng và quan sát thực tế dòng xe trên nhánh XVNT (từ Thị Nghè lên), có thể xác định ngưỡng lưu lượng tới hạn của nút giao Hàng Xanh như sau:

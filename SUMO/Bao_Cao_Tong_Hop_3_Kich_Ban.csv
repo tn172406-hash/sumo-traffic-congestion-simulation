@@ -1,13 +1,13 @@
 ﻿CHỈ SỐ ĐÁNH GIÁ GIAO THÔNG BẢN ĐỒ THẬT HÀNG XANH (SUMO),KỊCH BẢN 1 (THẤP ĐIỂM),KỊCH BẢN 2 (TRUNG BÌNH),KỊCH BẢN 3 (CAO ĐIỂM)
 Tỷ lệ lưu lượng (%),50%,100%,175%
-Tổng số xe nạp vào mạng (xe),2520,3303,3801
-Tổng số xe hoàn thành lộ trình (xe),1147,1554,1761
-Số xe đang kẹt tại thời điểm kết thúc (xe),1373,1749,2040
-Vận tốc trung bình toàn mạng (km/h),4.49,2.34,1.83
-Thời gian chờ trung bình toàn mạng (giây),603.99,808.3,850.25
-Tổn thất thời gian trung bình (giây),634.28,841.5,882.32
+Tổng số xe nạp vào mạng (xe),7101,8687,8238
+Tổng số xe hoàn thành lộ trình (xe),5566,6834,6397
+Số xe đang kẹt tại thời điểm kết thúc (xe),1535,1853,1841
+Vận tốc trung bình toàn mạng (km/h),6.5,4.53,3.73
+Thời gian chờ trung bình toàn mạng (giây),166.98,110.61,142.73
+Tổn thất thời gian trung bình (giây),210.61,136.73,174.82
 --- THỜI GIAN CHỜ THEO LOẠI XE (giây) ---,,,
-Thời gian chờ: Xe máy,0,0,0
-Thời gian chờ: Ô tô con,0,0,0
-Thời gian chờ: Xe buýt,0,0,0
-Số xe dừng đỗ kẹt lớn nhất tại 1 thời điểm (xe),1270,1616,1898
+Thời gian chờ: Xe máy,172.3,110.8,147.8
+Thời gian chờ: Ô tô con,150.1,102.8,120.5
+Thời gian chờ: Xe buýt,133.8,263.1,303.9
+Số xe dừng đỗ kẹt lớn nhất tại 1 thời điểm (xe),1315,1722,1796

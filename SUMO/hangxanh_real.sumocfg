@@ -4,7 +4,7 @@
         <net-file value="hangxanh_real.net.xml"/>
         <route-files value="hangxanh_real.rou.xml"/>
         <!-- File chứa toàn bộ nhà cửa, trường ĐH HUTECH, các tòa nhà, công viên cây xanh trích xuất từ OSM -->
-        <additional-files value="hangxanh.vtypes.xml,hangxanh_buildings.poly.xml"/>
+        <additional-files value="hangxanh.vtypes.xml"/>
     </input>
 
     <time>

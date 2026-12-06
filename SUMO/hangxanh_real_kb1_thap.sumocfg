@@ -5,7 +5,7 @@
     <input>
         <net-file value="hangxanh_real.net.xml"/>
         <route-files value="hangxanh_real.rou.xml"/>
-        <additional-files value="hangxanh.vtypes.xml,hangxanh_buildings.poly.xml"/>
+        <additional-files value="hangxanh.vtypes.xml"/>
     </input>
 
     <scale value="0.2"/>

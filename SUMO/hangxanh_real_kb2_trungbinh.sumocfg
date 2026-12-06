@@ -5,7 +5,7 @@
     <input>
         <net-file value="hangxanh_real.net.xml"/>
         <route-files value="hangxanh_real.rou.xml"/>
-        <additional-files value="hangxanh.vtypes.xml,hangxanh_buildings.poly.xml"/>
+        <additional-files value="hangxanh.vtypes.xml"/>
     </input>
 
     <!-- Hệ số 0.85: Tăng mật độ xe cực kỳ đông đúc (gần 6.000 xe/h) -->
